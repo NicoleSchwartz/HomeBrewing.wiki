@@ -116,3 +116,18 @@ When it is time to racking into a secondary fermentation add
 * orange peel
 
 inspired by [https://www.brewtoad.com/recipes/earl-grey-ipa-gunnamatta-inspired](https://www.brewtoad.com/recipes/earl-grey-ipa-gunnamatta-inspired)
+
+# Batches
+##1
+### Brewed On
+7/11/15
+
+SG
+### Racked On
+7/18/15
+
+SG
+### Bottled On
+7/22/15
+
+SG: Didn't record?
