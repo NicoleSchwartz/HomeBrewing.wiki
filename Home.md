@@ -2,7 +2,7 @@ Here I am tracking my tea beer experiments
 
 There are also documents from the homebrewing classes I have hosted in this repository.
 
-* Lady Devotea IPA (lavender earl grey)
+* [Lady Devotea IPA (lavender earl grey)](https://github.com/NicoleSchwartz/HomeBrewing/wiki/Lady-Devotea-IPA-%28lavender-earl-grey%29)
 * Star Chai Milk stout
 * White Nights Mead
 * 1001 Nights Mead
