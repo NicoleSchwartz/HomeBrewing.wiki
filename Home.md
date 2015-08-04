@@ -1,0 +1,17 @@
+Here I am tracking my tea beer experiments
+
+There are also documents from the homebrewing classes I have hosted in this repository.
+
+* Lady Devotea IPA (lavender earl grey)
+* Star Chai Milk stout
+* White Nights Mead
+* 1001 Nights Mead
+* Rose Blush Mead
+* Aussie Ginger Chai Hard Cider
+* 1910 Hard Cider
+* Lord Petersham's Traditional Bitter
+* Jasmine Green Tea Wheat Beer
+* Aussie Chai Ginger Beer
+* Lapsang Souchong Porter
+* WTC Lemongrass & Ginger Hefeweizen
+* Finbarr’s Revenge Nut brown
