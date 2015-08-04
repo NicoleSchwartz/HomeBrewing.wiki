@@ -1,0 +1,69 @@
+# Star Spangled Chai Milk Stout - 6 gallons
+## Ingredients
+~5.2-6.6 lb
+Breiss Golden Light LME
+http://www.amazon.com/gp/product/B003BCUN9M
+
+1 lb
+Oats, Flaked
+http://www.northernbrewer.com/shop/flaked-oats-1-lb-unmilled 
+
+1 lb
+Carapils® Malt
+http://www.northernbrewer.com/shop/briess-carapils-malt 
+
+1 lb
+Amber Malt
+http://www.northernbrewer.com/shop/crisp-amber-malt 
+
+1 lb
+Chocolate Malt
+http://www.northernbrewer.com/shop/briess-chocolate-malt 
+
+1 oz
+Northern Brewer (DE) hops
+http://www.northernbrewer.com/shop/german-northern-brewer-hop-pellets 
+
+
+Safale US-05
+http://www.northernbrewer.com/shop/safale-us-05-american-ale-yeast 
+
+1 lb
+Lactose
+http://www.northernbrewer.com/shop/lactose-1-lb 
+
+8 oz
+Star Spangled Chai Tea
+https://thedevoteausa.myshopify.com/products/star-spangled-chai 
+
+### Test Batches
+1
+Star Spangled Chai 8.1oz per 6gal (1.35)
+2
+Star Spangled Chai 6.6oz per 6gal (1.10)
+3
+Star Spangled Chai 4.5oz per 6gal (.75)
+4
+Star Spangled Chai 2.4oz per 6gal (.4)
+5
+None
+
+## Steps:
+Prep your yeast (Optimum temp: 59°-75° F, 81% attenuation. 80degF +-6° for proofing temp)
+Steep in grain bag while bringing to 170F - we used 4 gallons to start
+* Oats, Flaked
+* Carapils® Malt
+* Amber Malt
+* Chocolate Malt
+Pull up - drain - set aside to cool
+Add the following - and stir frequently - watch out for boil over - don't put on lid
+Add to boil right before 210F - add Breiss Golden Light LME
+Let reach a boil. 212F 0 minutes - add Northern Brewer (DE) hops
+Start timer.
+45-50 minute mark of boil add lactose
+After you boil it 60 minutes, cut off heat and cool to 80F
+Put Safale US-05 yeast into fermentor, pour in wort and strain out hop particles
+Add more (sealed distilled) water to bring amount to 6 gallons
+Record Starting gravity
+Ferment at 59-75F
+When you rack / secondary ferment add the Star Spangled Chai Tea and let sit >1 week
