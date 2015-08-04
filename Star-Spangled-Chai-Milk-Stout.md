@@ -71,3 +71,15 @@ None
 1. Record Starting gravity
 1. Ferment at 59-75F
 1. When you rack / secondary ferment add the Star Spangled Chai Tea and let sit >1 week
+
+# Batches
+## 1
+### Brewed
+7/18/15
+
+SG:
+### Racked
+8/2/15
+
+SG: 1.020
+###Bottled
