@@ -39,12 +39,16 @@ https://thedevoteausa.myshopify.com/products/star-spangled-chai
 ### Test Batches
 1
 Star Spangled Chai 8.1oz per 6gal (1.35)
+
 2
 Star Spangled Chai 6.6oz per 6gal (1.10)
+
 3
 Star Spangled Chai 4.5oz per 6gal (.75)
+
 4
 Star Spangled Chai 2.4oz per 6gal (.4)
+
 5
 None
 
