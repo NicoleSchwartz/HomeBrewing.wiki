@@ -114,3 +114,5 @@ Record Starting gravity
 When it is time to racking into a secondary fermentation add
 * tea
 * orange peel
+
+inspired by [https://www.brewtoad.com/recipes/earl-grey-ipa-gunnamatta-inspired](https://www.brewtoad.com/recipes/earl-grey-ipa-gunnamatta-inspired)
