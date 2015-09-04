@@ -1,9 +1,9 @@
 # Rose Blush Mead - 3 gallons #
 
 ## Ingredients ##
-  * 1.5 gallons cold brewed iced tea made with 3 ounces The Devotea USA [White Nights (WTC)](http://thedevoteausa.myshopify.com/products/rose-blush)
+  * 1.5 gallons cold brewed iced tea made with 3 ounces The Devotea USA [Rose Blush](http://thedevoteausa.myshopify.com/products/rose-blush)
 [NB Artisanal Standard Dry Mead Kit](http://www.northernbrewer.com/shop/artisanal-dry-mead-kit)
-  * 6.8 lbs Ames Farm Artisanal Minnesota Honey.
+  * 8.3 lbs Ames Farm Artisanal Minnesota Honey.
   * 2 packets yeast nutrient.
   * Wyeast 4021 Champagne Yeast
 
@@ -71,7 +71,7 @@ BOTTLING DAY
 
 PH-4
 
-SG 1.080
+SG 1.090
 
 
 ### Racked On
