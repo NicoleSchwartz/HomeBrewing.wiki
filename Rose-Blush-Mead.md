@@ -2,10 +2,10 @@
 
 ## Ingredients ##
   * 1.5 gallons cold brewed iced tea made with 3 ounces The Devotea USA [Rose Blush](http://thedevoteausa.myshopify.com/products/rose-blush)
-[NB Artisanal Standard Dry Mead Kit](http://www.northernbrewer.com/shop/artisanal-dry-mead-kit)
-  * 8.3 lbs Ames Farm Artisanal Minnesota Honey.
-  * 2 packets yeast nutrient.
-  * Wyeast 4021 Champagne Yeast
+  * [NB Artisanal Standard Dry Mead Kit](http://www.northernbrewer.com/shop/artisanal-dry-mead-kit)
+    * 8.3 lbs Ames Farm Artisanal Minnesota Honey.
+    * 2 packets yeast nutrient.
+    * Wyeast 4021 Champagne Yeast
 
 ## Steps: ##
 
