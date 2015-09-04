@@ -9,11 +9,9 @@
 
 ## Steps: ##
 
-A FEW DAYS BEFORE BREWING DAY
+ON BREWING DAY
 
 1. Remove the yeast from the refrigerator, and “smack” as shown on the back of the yeast package. Leave it in a warm place (70-80° F) to incubate until the pack begins to inflate. Allow at least 3 hours for inflation; some packs may take up to several days to show inflation. Do not brew with inactive yeast — we can replace the yeast, but not a batch that fails to ferment properly.
-
-ON BREWING DAY
 
 2. Sanitize the fermenting equipment – fermenter, lid or stopper, fermentation lock, funnel, etc – along with the yeast pack and a pair of scissors.
 
