@@ -6,7 +6,7 @@ There are also documents from the homebrewing classes I have hosted in this repo
 * [Star Chai Milk stout](https://github.com/NicoleSchwartz/HomeBrewing/wiki/Star-Spangled-Chai-Milk-Stout)
 * [White Nights Mead](https://github.com/NicoleSchwartz/HomeBrewing/wiki/White-Nights-Mead)
 * [1001 Nights Mead](https://github.com/NicoleSchwartz/HomeBrewing/wiki/1001-Nights-Mead)
-* Rose Blush Mead
+* [Rose Blush Mead](https://github.com/NicoleSchwartz/HomeBrewing/wiki/Rose-Blush-Mead)
 * Aussie Ginger Chai Hard Cider
 * 1910 Hard Cider
 * Lord Petersham's Traditional Bitter
