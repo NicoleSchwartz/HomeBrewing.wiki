@@ -131,3 +131,11 @@ SG
 7/22/15
 
 SG: Didn't record?
+
+# Opinions
+
+##8/.5
+good flavor! hoppy but not too much - you can taste the lavendar, oranges, and oil of the bergamot. The hops and tannins of the black tea blend together.
+
+##12
+too sour, soapy, hoppy - needs the orange
