@@ -84,3 +84,19 @@ SG:
 SG: 1.020
 ###Bottled
 8/9/15
+
+# Opinions
+
+more porter than stout, need to tweak recipe
+
+##.4
+mellow, sweet, not much flavor
+
+##.75
+strong anise smell, tastes a bit like rootbeer, a little coffee/toffee
+
+## 1.1
+a little bitter, notes of apricot and anise, tasty!
+
+## 1.35
+sweeter, smells of anise, notes of cherry and apricot - very tasty.
