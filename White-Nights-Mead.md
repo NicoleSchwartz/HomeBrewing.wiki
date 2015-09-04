@@ -64,11 +64,17 @@ BOTTLING DAY
 20. Bottles may be consumed 2 weeks after bottling or kept and aged for 6 months or more to achieve superior flavor
 
 # Batches
+
 ##1
+
 ### Brewed On
+
 8/29/15
+
 PH-4
+
 SG 1.080
+
 
 ### Racked On
 
