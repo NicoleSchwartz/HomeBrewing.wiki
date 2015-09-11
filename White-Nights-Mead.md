@@ -1,4 +1,4 @@
-# White Nights Mead - 3 gallons #
+# White Nights Mead - 4 gallons #
 
 ## Ingredients ##
   * 1.5 gallons cold brewed iced tea made with 3 ounces The Devotea USA [White Nights (WTC)](http://thedevoteausa.myshopify.com/products/white-nights-wtc)
@@ -75,6 +75,10 @@ SG 1.080
 
 
 ### Racked On
+
+9/9/15
+
+SG 1.000
 
 ### Bottled On
 
