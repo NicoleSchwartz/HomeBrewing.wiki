@@ -1,4 +1,4 @@
-# 1001 Nights Mead - 3 gallons #
+# 1001 Nights Mead - 2.5 gallons #
 
 ## Ingredients ##
   * 1.5 gallons cold brewed iced tea made with 3 ounces The Devotea USA [1001 Nights (WTC)](http://thedevoteausa.myshopify.com/products/1001-nights)
@@ -75,6 +75,10 @@ SG 1.090
 
 
 ### Racked On
+
+9/9/15
+
+SG 1.000
 
 ### Bottled On
 
