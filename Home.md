@@ -7,7 +7,7 @@ There are also documents from the homebrewing classes I have hosted in this repo
 * [White Nights Mead](https://github.com/NicoleSchwartz/HomeBrewing/wiki/White-Nights-Mead)
 * [1001 Nights Mead](https://github.com/NicoleSchwartz/HomeBrewing/wiki/1001-Nights-Mead)
 * [Rose Blush Mead](https://github.com/NicoleSchwartz/HomeBrewing/wiki/Rose-Blush-Mead)
-* Aussie Ginger Chai Hard Cider
+* [Aussie Ginger Chai Hard Cider](https://github.com/NicoleSchwartz/HomeBrewing/wiki/Aussie-Ginger-Chai-Hard-Cider)
 * 1910 Hard Cider
 * Lapsang Souchong Hard Cider
 * WTC L&G Hard Cider
