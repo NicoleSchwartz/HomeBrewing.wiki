@@ -1,65 +1,50 @@
 # Aussie Ginger Chai Hard Cider - ? gallons #
 
 ## Ingredients ##
--tea
--5 gallons of preservative-free, sweet apple cider, preferably unpasteurized
--yeast, one of
---wine yeast (Lalvin 71B, Red Star Champagne or Red Star Cote des Blancs, Lalvin EC-1118 or 71B-1122, Red Star Premier Cuvee or Cote des Blancs)
---Cooper’s Ale Yeast OR one liquid yeast
---White Labs and Wyeast make excellent cider yeast strains.
---beer yeast Wyeast 3724 Belgian Saison or 3944 Witbier will contribute spicy black pepper phenolics, while Wyeast 4783 Rudesheimer and Wyeast 4242 Chablis will preserve the delicate character of the apples and add their own aromatic complexity. 
--pectic enzyme
--yeast nutrient
--optional:sugar
--fining agent, such as Super-Kleer
--sulfite?
+- 4.5 oz tea
+- 3 gallons of preservative-free apple juice
+- yeast - Red Star Premier Cuvee or Cote des Blancs)
+- pectic enzyme
+- yeast nutrient
+- yeast energizer
+- 1 lb dark brown sugar
+- fining agent, such as Super-Kleer
 
 ## Steps: ##
+
+Borrowing from
+
+Midwest supplies
 http://www.midwestsupplies.com/media/pdf-printouts/Cider.pdf
 
+Northern Brewer
 http://www.northernbrewer.com/documentation/cider.pdf
 
 1. ACQUIRE JUICE
 
 Ensure that the juice doesn’t have preservatives; sorbate, sorbitol, sulfite, things of that sort. Ascorbic acid / vitamin C is just fine.
 
-2. TEST AND ADDITIONS
+2. PREP YEAST
 
-If the juice is cloudy, add pectic enzyme at the rate of 1/2 tsp per gallon. 
+Add 1 tsp sugar, 1/2 tsp engergizer and 1.2 tsp nutrient to your yeast with some water.
 
-If the juice is unpasteurized, add a small amount of sulfite (1/4 tsp potassium metabisulfite per 5 gallons or 1 crushed Campden tablet). Blend with a little juice to dissolve, then add to the bulk of the batch.
+3. BREW
 
-Add yeast nutrient. Wyeast Wine or Beer Nutrient, or generic Yeast Nutrient. Roughly 1/4 tsp per gallon is a good starting point. Be prepared to add more once fermentation is well under way.
+Warm juice with 1 pound of sugar until it reaches 180-190F
 
-Check the gravity with a hydrometer or refractometer. Record the result. This number will help determine the alcohol by 
-volume of the cider, as well as act as a window into the fermentation process. 
+Add the tea in a bag - leave room for expansion.
 
-OPTIONAL:
+Steep 6-8 minutes
 
-Chaptalize (add sugar). If you’d like a stronger cider, add a simple sugar at this time. The sugar will ferment 
-out entirely, increasing alcohol content, thinning the body, and amplifying acidity. Partially refined and darker sugars are more prone to affect the flavor. One pound of sugar in five gallons will add approximately one percent alcohol by volume. 
+Remove tea.
 
-Belgian candi sugars, honeys, or plain corn sugar all work well and have unique effects.
-
-OPTIONAL:
-
-Add acid. Most juice, especially juice made from later season apples, will have a lot of sweetness, but little acid. 
-Acid helps to balance the cider by adding sharp, crisp character. Small amounts of malic acid can be added to taste, up to one tablespoon in five gallons. To ensure more accuracy and repeatability, consider measuring the pH or using an acid titration kit to determine approximate acid content. Remember, it’s always possible to add a little more, so err on the side of caution.
-
-OPTIONAL:
-
-Add tannin. Tannin helps the cider’s “grip” and structure. These are sensations more than flavors, but can 
-add wonderful complexity to the finished product. Start small, as it doesn’t take much to get the desired effect. Liquid or dry tannin can be used to equal effectiveness. Remember, it’s always possible to add a little more, so err on the side of caution.
+Cool juice.
 
 3. ADD YEAST
 
-“Cider” yeast works well and is available in liquid form from White Labs and Wyeast. The Wyeast strain tends to be cleaner and quicker, while the White Labs strain is a little slower and tends to preserve the character of the apples better. 
+Add yeast when it cools to proper temperature.
 
-Wine yeasts, such as Lalvin EC-1118 or 71B-1122, Red Star Premier Cuvee or Cote des Blancs are also popular. They are alcohol and nutrient tolerant, work quickly and relatively cleanly, and are not sensitive to temperature. 
-
-Beer yeast and characterful wine yeasts can impart specific character. Wyeast 3724 Belgian Saison or 3944 Witbier will contribute spicy black pepper phenolics, while Wyeast 4783 Rudesheimer and Wyeast 4242 Chablis will preserve the delicate character of the apples and add their own aromatic complexity. Fermentation temperature can also have a big impact on yeast character. 
-
-Experiment and determine what you like most.
+Check the gravity with a hydrometer or refractometer. Record the result. This number will help determine the alcohol by volume of the cider, as well as act as a window into the fermentation process. 
 
 4. FERMENTATION
 
@@ -89,6 +74,8 @@ If you’d like still cider, add a small amount of sulfite, usually 1/4 tsp per 
 ##1
 
 ### Brewed On
+
+Oct 3, 2015
 
 ### Racked On
 
