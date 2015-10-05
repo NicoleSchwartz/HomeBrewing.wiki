@@ -1,4 +1,4 @@
-# Aussie Ginger Chai Hard Cider - ? gallons #
+# Aussie Ginger Chai Hard Cider - 3 gallons #
 
 ## Ingredients ##
 - 4.5 oz tea
