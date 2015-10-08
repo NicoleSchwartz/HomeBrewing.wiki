@@ -80,6 +80,8 @@ Oct 3, 2015
 
 SG 1.060 (no temp adjust)
 
+6min @ 190F
+
 ### Racked On
 
 ### Bottled On
