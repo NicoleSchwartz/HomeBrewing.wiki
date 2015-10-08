@@ -3,7 +3,7 @@
 ## Ingredients ##
 - 4.5 oz tea
 - 3 gallons of preservative-free apple juice
-- yeast - Red Star Premier Cuvee or Cote des Blancs)
+- yeast - Red Star Cote des Blancs
 - pectic enzyme
 - yeast nutrient
 - yeast energizer
@@ -12,7 +12,7 @@
 
 ## Steps: ##
 
-Borrowing from
+Borrowing instructions from
 
 Midwest supplies
 http://www.midwestsupplies.com/media/pdf-printouts/Cider.pdf
@@ -26,7 +26,7 @@ Ensure that the juice doesn’t have preservatives; sorbate, sorbitol, sulfite, 
 
 2. PREP YEAST
 
-Add 1 tsp sugar, 1/2 tsp engergizer and 1.2 tsp nutrient to your yeast with some water.
+Add 1 tsp sugar, 1/2 tsp engergizer and 1/2 tsp nutrient to your yeast with some water.
 
 3. BREW
 
@@ -34,7 +34,7 @@ Warm juice with 1 pound of sugar until it reaches 180-190F
 
 Add the tea in a bag - leave room for expansion.
 
-Steep 6-8 minutes
+Steep 7 minutes
 
 Remove tea.
 
