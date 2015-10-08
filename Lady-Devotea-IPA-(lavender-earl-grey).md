@@ -123,6 +123,7 @@ inspired by [https://www.brewtoad.com/recipes/earl-grey-ipa-gunnamatta-inspired]
 7/11/15
 
 SG
+
 ### Racked On
 7/18/15
 
@@ -137,7 +138,34 @@ SG: Didn't record?
 ##8/.5
 good flavor! hoppy but not too much - you can taste the lavendar, oranges, and oil of the bergamot. The hops and tannins of the black tea blend together.
 
+##8
+needs orange
+
+##12/.5
+too much
+
 ##12
 too sour, soapy, hoppy - needs the orange
+
+##2
+### Brewed On
+10/3/15
+
+SG 1.081 (temp adjust was .001)
+
+### Racked On
+TBD
+
+SG
+
+### Bottled On
+TBD
+
+SG
+
+# Opinions
+
+#6 ounces Lady Devotea, .5 ounces orange peel
+
 
 [Pictures](https://goo.gl/photos/Go5rPaYepw9j2tNTA)
