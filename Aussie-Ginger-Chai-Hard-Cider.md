@@ -1,13 +1,14 @@
 # Aussie Ginger Chai Hard Cider - 3 gallons #
 
 ## Ingredients ##
-- 4.5 oz tea
+- 4.5 oz [Aussie Ginger Chai](http://thedevoteausa.myshopify.com/products/aussie-ginger-chai) tea
 - 3 gallons of preservative-free apple juice
-- yeast - Red Star Cote des Blancs
+- yeast - [Red Star Cote des Blancs](http://www.northernbrewer.com/shop/red-star-cote-des-blanc-epernay-2)
 - pectic enzyme
-- yeast nutrient
-- yeast energizer
-- 1 lb dark brown sugar
+- [yeast nutrient](http://www.northernbrewer.com/shop/yeast-nutrient)
+- [yeast energizer](http://www.northernbrewer.com/shop/yeast-energizer)
+- 1/2 lb dark brown sugar
+- [sugar](http://www.northernbrewer.com/shop/priming-sugar)
 - fining agent, such as Super-Kleer
 
 ## Steps: ##
@@ -76,6 +77,10 @@ If you’d like still cider, add a small amount of sulfite, usually 1/4 tsp per 
 ### Brewed On
 
 Oct 3, 2015
+
+SG 1.058 (no temp adjust)
+
+7min @ 180F
 
 ### Racked On
 
