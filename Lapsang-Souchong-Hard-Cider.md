@@ -3,11 +3,12 @@
 ## Ingredients ##
 - 4.5 oz [Lapsang Souchong](http://thedevoteausa.myshopify.com/products/lapsang-souchong-black-tea) tea
 - 3 gallons of preservative-free apple juice
-- yeast - Red Star Cote des Blancs
+- yeast - [Red Star Cote des Blancs](http://www.northernbrewer.com/shop/red-star-cote-des-blanc-epernay-2)
 - pectic enzyme
-- yeast nutrient
-- yeast energizer
+- [yeast nutrient](http://www.northernbrewer.com/shop/yeast-nutrient)
+- [yeast energizer](http://www.northernbrewer.com/shop/yeast-energizer)
 - 1 lb dark brown sugar
+- [sugar](http://www.northernbrewer.com/shop/priming-sugar)
 - fining agent, such as Super-Kleer
 
 ## Steps: ##
