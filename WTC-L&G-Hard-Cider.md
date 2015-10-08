@@ -1,13 +1,14 @@
-# WTC L&G Hard Cider - 3 gallons #
+# WTC L&G Hard Cider - 11 Quart #
 
 ## Ingredients ##
-- 4.5 oz tea
-- 3 gallons of preservative-free apple juice
-- yeast - Red Star Cote des Blancs
+- 4.5 oz [Ginger and Lemongrass (WTC)](thedevoteausa.myshopify.com/products/ginger-and-lemongrass-wtc) tea
+- 11 Qt gallons of preservative-free apple juice
+- yeast - [Red Star Cote des Blancs](http://www.northernbrewer.com/shop/red-star-cote-des-blanc-epernay-2)
 - pectic enzyme
-- yeast nutrient
-- yeast energizer
+- [yeast nutrient](http://www.northernbrewer.com/shop/yeast-nutrient)
+- [yeast energizer](http://www.northernbrewer.com/shop/yeast-energizer)
 - 1 lb dark brown sugar
+- [sugar](http://www.northernbrewer.com/shop/priming-sugar)
 - fining agent, such as Super-Kleer
 
 ## Steps: ##
@@ -30,11 +31,11 @@ Add 1 tsp sugar, 1/2 tsp engergizer and 1/2 tsp nutrient to your yeast with some
 
 3. BREW
 
-Warm juice with 1 pound of sugar until it reaches 180-190F
+Warm juice with 1 pound of sugar until it reaches 160-170F
 
 Add the tea in a bag - leave room for expansion.
 
-Steep 7 minutes
+Steep 8 minutes
 
 Remove tea.
 
@@ -76,6 +77,8 @@ If you’d like still cider, add a small amount of sulfite, usually 1/4 tsp per 
 ### Brewed On
 
 Oct 3, 2015
+
+SG 1.065 (no temp adjust)
 
 ### Racked On
 
