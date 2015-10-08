@@ -1,7 +1,7 @@
 # Lapsang Souchong Hard Cider - 3 gallons #
 
 ## Ingredients ##
-- 4.5 oz tea
+- 4.5 oz [Lapsang Souchong](http://thedevoteausa.myshopify.com/products/lapsang-souchong-black-tea) tea
 - 3 gallons of preservative-free apple juice
 - yeast - Red Star Cote des Blancs
 - pectic enzyme
@@ -34,7 +34,7 @@ Warm juice with 1 pound of sugar until it reaches 180-190F
 
 Add the tea in a bag - leave room for expansion.
 
-Steep 7 minutes
+Steep 6 minutes at 190F
 
 Remove tea.
 
@@ -76,6 +76,8 @@ If you’d like still cider, add a small amount of sulfite, usually 1/4 tsp per 
 ### Brewed On
 
 Oct 3, 2015
+
+SG 1.060 (no temp adjust)
 
 ### Racked On
 
