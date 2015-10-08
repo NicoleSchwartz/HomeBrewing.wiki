@@ -9,7 +9,7 @@ There are also documents from the homebrewing classes I have hosted in this repo
 * [Rose Blush Mead](https://github.com/NicoleSchwartz/HomeBrewing/wiki/Rose-Blush-Mead)
 * [Aussie Ginger Chai Hard Cider](https://github.com/NicoleSchwartz/HomeBrewing/wiki/Aussie-Ginger-Chai-Hard-Cider)
 * 1910 Hard Cider
-* Lapsang Souchong Hard Cider
+* [Lapsang Souchong Hard Cider](https://github.com/NicoleSchwartz/HomeBrewing/wiki/Lapsang-Souchong-Hard-Cider)
 * WTC L&G Hard Cider
 * Lord Petersham's Traditional Bitter
 * Jasmine Green Tea Wheat Beer
