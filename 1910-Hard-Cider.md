@@ -76,6 +76,12 @@ If you’d like still cider, add a small amount of sulfite, usually 1/4 tsp per 
 
 ### Brewed On
 
+10/11/15
+
+185degF for 7min
+
+SG 1.064 @ 78 degF. +0.002 adjust. 1.066 final
+
 ### Racked On
 
 ### Bottled On
