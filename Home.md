@@ -3,7 +3,7 @@ Here I am tracking my tea beer experiments
 There are also documents from the homebrewing classes I have hosted in this repository.
 
 * [Lady Devotea IPA (lavender earl grey)](https://github.com/NicoleSchwartz/HomeBrewing/wiki/Lady-Devotea-IPA-%28lavender-earl-grey%29)
-* [Star Chai Milk stout](https://github.com/NicoleSchwartz/HomeBrewing/wiki/Star-Spangled-Chai-Milk-Stout)
+* [Star Chai Milk Porter](https://github.com/NicoleSchwartz/HomeBrewing/wiki/Star-Spangled-Chai-Milk-Stout)
 * [White Nights Mead](https://github.com/NicoleSchwartz/HomeBrewing/wiki/White-Nights-Mead)
 * [1001 Nights Mead](https://github.com/NicoleSchwartz/HomeBrewing/wiki/1001-Nights-Mead)
 * [Rose Blush Mead](https://github.com/NicoleSchwartz/HomeBrewing/wiki/Rose-Blush-Mead)
@@ -14,6 +14,6 @@ There are also documents from the homebrewing classes I have hosted in this repo
 * Lord Petersham's Traditional Bitter
 * Jasmine Green Tea Wheat Beer
 * Aussie Chai Ginger Beer
-* Lapsang Souchong Porter
+* [Lapsang Souchong Porter](https://github.com/NicoleSchwartz/HomeBrewing/wiki/Lapsang-Souchong-Porter)
 * [WTC Lemongrass & Ginger Wheat Beer](https://github.com/NicoleSchwartz/HomeBrewing/wiki/WTC-Lemongrass-&-Ginger-Wheat-Beer)
 * Finbarr’s Revenge Nut brown
