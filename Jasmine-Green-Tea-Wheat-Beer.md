@@ -1,4 +1,4 @@
-# WTC Lemongrass & Ginger Wheat Beer - 5 gallons
+# Jasmine Green Tea Wheat Beer - 5 gallons
 
 Based on https://www.brewtoad.com/recipes/easy-wheat-beer
 
