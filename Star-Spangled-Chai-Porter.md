@@ -1,4 +1,4 @@
-# Star Spangled Chai Milk Stout - 6 gallons
+# Star Spangled Chai Porter - 6 gallons
 ## Ingredients
 ~5.2-6.6 lb
 Breiss Golden Light LME
