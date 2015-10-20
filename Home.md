@@ -15,5 +15,5 @@ There are also documents from the homebrewing classes I have hosted in this repo
 * Jasmine Green Tea Wheat Beer
 * Aussie Chai Ginger Beer
 * Lapsang Souchong Porter
-* WTC Lemongrass & Ginger Hefeweizen
+* WTC Lemongrass & Ginger Wheat Beer
 * Finbarr’s Revenge Nut brown
