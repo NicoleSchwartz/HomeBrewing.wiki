@@ -217,7 +217,7 @@ SG 1.081 (temp adjust was .001)
 ### Racked On
 10/20/15
 
-SG: Didn't record?
+SG: 1.023
 
 ### Bottled On
 10/27/15
