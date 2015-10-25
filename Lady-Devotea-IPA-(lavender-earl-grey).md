@@ -184,7 +184,6 @@ SG: Didn't record?
 
 too much
 
-
 ##1D
 12 LD / .5 orange peel
 
@@ -207,45 +206,25 @@ SG: Didn't record?
 
 too sour, soapy, hoppy - needs the orange
 
-
 ##2
 6 LD 
 
-### Brewed On
-7/11/15
-
-SG: Didn't record?
-
-### Racked On
-7/18/15
-
-SG: Didn't record?
-
-### Bottled On
-7/22/15
-
-SG: Didn't record?
-
-### Opinion
-2
 ### Brewed On
 10/3/15
 
 SG 1.081 (temp adjust was .001)
 
 ### Racked On
-TBD
+10/20/15
 
-SG
+SG: Didn't record?
 
 ### Bottled On
-TBD
+10/27/15
 
-SG
+SG: Didn't record?
 
-# Opinions
-
-#6 ounces Lady Devotea, .5 ounces orange peel
-
+### Opinion
+10/3/15
 
 [Pictures](https://goo.gl/photos/Go5rPaYepw9j2tNTA)
