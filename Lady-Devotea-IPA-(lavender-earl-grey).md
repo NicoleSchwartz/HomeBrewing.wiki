@@ -118,36 +118,116 @@ When it is time to racking into a secondary fermentation add
 inspired by [https://www.brewtoad.com/recipes/earl-grey-ipa-gunnamatta-inspired](https://www.brewtoad.com/recipes/earl-grey-ipa-gunnamatta-inspired)
 
 # Batches
-##1
+##1A
+8 LD / .5 orange peel
+
 ### Brewed On
 7/11/15
 
-SG
+SG: Didn't record?
 
 ### Racked On
 7/18/15
 
-SG
+SG: Didn't record?
+
 ### Bottled On
 7/22/15
 
 SG: Didn't record?
 
-# Opinions
+### Opinion
 
-##8/.5
 good flavor! hoppy but not too much - you can taste the lavendar, oranges, and oil of the bergamot. The hops and tannins of the black tea blend together.
 
-##8
+##1B
+8 LD
+
+### Brewed On
+7/11/15
+
+SG: Didn't record?
+
+### Racked On
+7/18/15
+
+SG: Didn't record?
+
+### Bottled On
+7/22/15
+
+SG: Didn't record?
+
+### Opinion
+
 needs orange
 
-##12/.5
+##1C
+12 LD / .5 orange peel
+
+### Brewed On
+7/11/15
+
+SG: Didn't record?
+
+### Racked On
+7/18/15
+
+SG: Didn't record?
+
+### Bottled On
+7/22/15
+
+SG: Didn't record?
+
+### Opinion
+
 too much
 
-##12
+
+##1D
+12 LD / .5 orange peel
+
+### Brewed On
+7/11/15
+
+SG: Didn't record?
+
+### Racked On
+7/18/15
+
+SG: Didn't record?
+
+### Bottled On
+7/22/15
+
+SG: Didn't record?
+
+### Opinion
+
 too sour, soapy, hoppy - needs the orange
 
+
 ##2
+6 LD 
+
+### Brewed On
+7/11/15
+
+SG: Didn't record?
+
+### Racked On
+7/18/15
+
+SG: Didn't record?
+
+### Bottled On
+7/22/15
+
+SG: Didn't record?
+
+### Opinion
+2
 ### Brewed On
 10/3/15
 
