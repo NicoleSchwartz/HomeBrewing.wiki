@@ -84,6 +84,16 @@ SG 1.060 (no temp adjust)
 
 ### Racked On
 
+10/20/15
+
+SG 1.000
+
 ### Bottled On
+
+10/28/15
+
+SG 1.000
+
+ABV 7.88%
 
 [Pictures](https://goo.gl/photos/Go5rPaYepw9j2tNTA)
