@@ -86,4 +86,12 @@ SG 1.065 (no temp adjust)
 
 ### Bottled On
 
+10/29/15
+
+60g priming sugar
+
+SG: 1.000
+
+8.53% ABV
+
 [Pictures](https://goo.gl/photos/Go5rPaYepw9j2tNTA)
