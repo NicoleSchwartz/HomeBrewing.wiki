@@ -84,6 +84,10 @@ SG 1.065 (no temp adjust)
 
 ### Racked On
 
+10/20/15
+
+SG 1.000
+
 ### Bottled On
 
 10/29/15
