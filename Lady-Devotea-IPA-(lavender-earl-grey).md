@@ -222,9 +222,13 @@ SG: 1.023
 ### Bottled On
 10/27/15
 
-SG: Didn't record?
+used 125g priming sugar
+
+SG: 1.022
+
+ABV 7.75%
 
 ### Opinion
-10/3/15
+
 
 [Pictures](https://goo.gl/photos/Go5rPaYepw9j2tNTA)
