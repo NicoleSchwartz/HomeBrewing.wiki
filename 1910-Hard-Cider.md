@@ -84,6 +84,10 @@ SG 1.064 @ 78 degF. +0.002 adjust. 1.066 final
 
 ### Racked On
 
+10/20/15
+
+SG 1.000
+
 ### Bottled On
 
 [Pictures](https://goo.gl/photos/Go5rPaYepw9j2tNTA)
