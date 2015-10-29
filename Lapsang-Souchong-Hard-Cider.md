@@ -92,6 +92,8 @@ SG 1.000
 
 10/28/15
 
+60g priming sugar
+
 SG 1.000
 
 ABV 7.88%
