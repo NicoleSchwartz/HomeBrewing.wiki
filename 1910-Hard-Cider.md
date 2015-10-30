@@ -90,4 +90,12 @@ SG 1.000
 
 ### Bottled On
 
+11/1/15
+
+60g priming sugar
+
+SG: 1.000
+
+ABV: 8.66%
+
 [Pictures](https://goo.gl/photos/Go5rPaYepw9j2tNTA)
