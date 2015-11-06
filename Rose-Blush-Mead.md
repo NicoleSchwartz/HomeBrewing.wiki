@@ -73,7 +73,6 @@ PH-4
 
 SG 1.090
 
-
 ### Racked On
 
 9/9/15
@@ -81,5 +80,11 @@ SG 1.090
 SG 1.000
 
 ### Bottled On
+
+11/5/15
+
+SG 1.000
+
+ABV %11.9
 
 [Pictures](https://goo.gl/photos/Go5rPaYepw9j2tNTA)
