@@ -232,3 +232,6 @@ ABV 7.75%
 
 
 [Pictures](https://goo.gl/photos/Go5rPaYepw9j2tNTA)
+
+Note:
+Still a bit too much lavender?
