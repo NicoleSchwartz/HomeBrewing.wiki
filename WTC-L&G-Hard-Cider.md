@@ -99,3 +99,7 @@ SG: 1.000
 8.53% ABV
 
 [Pictures](https://goo.gl/photos/Go5rPaYepw9j2tNTA)
+
+Update:
+Needs more tea
+needs different yeast - try Belgian Strong Ale Yeast WLP545
