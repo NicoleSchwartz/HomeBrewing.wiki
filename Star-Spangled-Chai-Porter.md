@@ -119,6 +119,6 @@ SG: 1.26
 ###Bottled
 4/23/16
 
-Added 2.5 oz corn sugar (should have added 2)
+Added 2.5 oz corn sugar (should have added 2 as we were down to 4 gallons)
 
 SG: 1.022
