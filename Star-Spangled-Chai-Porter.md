@@ -37,21 +37,23 @@ Star Spangled Chai Tea
 https://thedevoteausa.myshopify.com/products/star-spangled-chai 
 
 ### Test Batches
-1
+1-1
 Star Spangled Chai 8.1oz per 6gal (1.35)
 
-2
+1-2
 Star Spangled Chai 6.6oz per 6gal (1.10)
 
-3
+1-3
 Star Spangled Chai 4.5oz per 6gal (.75)
 
-4
+1-4
 Star Spangled Chai 2.4oz per 6gal (.4)
 
-5
+1-5
 None
 
+2-0
+Star Spangled Chai 7.5oz per 6gal
 ## Steps:
 1. Prep your yeast (Optimum temp: 59°-75° F, 81% attenuation. 80degF +-6° for proofing temp)
 1. Steep in grain bag while bringing to 170F - we used 4 gallons to start
