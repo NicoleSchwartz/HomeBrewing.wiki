@@ -109,12 +109,12 @@ sweeter, smells of anise, notes of cherry and apricot - very tasty.
 ### Brewed
 3/20/16
 
-SG: 1.70
+SG: 1.070
 
 ### Racked
 4/3/16
 
-SG: 1.26
+SG: 1.026
 
 ###Bottled
 4/23/16
