@@ -102,3 +102,21 @@ a little bitter, notes of apricot and anise, tasty!
 sweeter, smells of anise, notes of cherry and apricot - very tasty.
 
 [Pictures](https://goo.gl/photos/Go5rPaYepw9j2tNTA)
+
+## 2
+### Brewed
+3/20/16
+
+SG: 1.70
+
+### Racked
+4/3/16
+
+SG: 1.26
+
+###Bottled
+4/23/16
+
+Added 2.5 oz corn sugar (should have added 2)
+
+SG: 1.022
