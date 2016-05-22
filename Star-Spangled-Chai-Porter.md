@@ -66,13 +66,14 @@ Star Spangled Chai 7.2oz per 6gal
 1. Add to boil right before 210F - add Breiss Golden Light LME
 1. Let reach a boil. 212F 0 minutes - add Northern Brewer (DE) hops
 1. Start timer.
-1. 45-50 minute mark of boil add lactose
-1. After you boil it 60 minutes, cut off heat and cool to 80F
+1. At 45-50 minute (of boil) add lactose
+ 1. You can also add teabag and boil 10 minutes instead of during secondary
+1. After you boil it 60 minutes (+10 from lactose), cut off heat and cool to 80F
 1. Put Safale US-05 yeast into fermentor, pour in wort and strain out hop particles
 1. Add more (sealed distilled) water to bring amount to 6 gallons
 1. Record Starting gravity
 1. Ferment at 59-75F
-1. When you rack / secondary ferment add the Star Spangled Chai Tea and let sit >1 week
+ 1. When you rack / secondary ferment add the Star Spangled Chai Tea and let sit >1 week
 
 # Batches
 ## 1
