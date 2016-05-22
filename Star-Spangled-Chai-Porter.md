@@ -53,7 +53,7 @@ Star Spangled Chai 2.4oz per 6gal (.4)
 None
 
 2-0
-Star Spangled Chai 7.5oz per 6gal
+Star Spangled Chai 7.2oz per 6gal
 ## Steps:
 1. Prep your yeast (Optimum temp: 59°-75° F, 81% attenuation. 80degF +-6° for proofing temp)
 1. Steep in grain bag while bringing to 170F - we used 4 gallons to start
