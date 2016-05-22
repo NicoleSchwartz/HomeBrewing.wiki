@@ -32,7 +32,7 @@ http://www.northernbrewer.com/shop/safale-us-05-american-ale-yeast
 Lactose
 http://www.northernbrewer.com/shop/lactose-1-lb 
 
-8 oz
+X? oz
 Star Spangled Chai Tea
 https://thedevoteausa.myshopify.com/products/star-spangled-chai 
 
