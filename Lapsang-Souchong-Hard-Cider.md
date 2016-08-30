@@ -99,3 +99,5 @@ SG 1.000
 ABV 7.88%
 
 [Pictures](https://goo.gl/photos/Go5rPaYepw9j2tNTA)
+
+Update: Smelled better than tasted
