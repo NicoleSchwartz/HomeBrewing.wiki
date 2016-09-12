@@ -99,3 +99,35 @@ SG: 1.000
 ABV: 8.66%
 
 [Pictures](https://goo.gl/photos/Go5rPaYepw9j2tNTA)
+
+
+##2
+
+### Brewed On
+
+Sept 11, 2016
+
+SG 17% brix / 1.070 (no temp adjust 80F)
+
+- 6 oz [1910: English Breakfast](http://thedevoteausa.myshopify.com/products/1910-english-breakfast) tea boiled 10 minutes
+- 3 Gallons of preservative-free apple juice
+- yeast - [Red Star Cote des Blancs](http://www.northernbrewer.com/shop/red-star-cote-des-blanc-epernay-2)
+- 1 lb dark brown sugar
+
+### Racked On
+
+date:
+
+SG:
+
+### Bottled On
+
+date:
+
+SG:
+
+Priming Sugar: 
+
+ABV: 
+
+### Feedback
