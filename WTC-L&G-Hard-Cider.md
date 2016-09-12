@@ -112,7 +112,7 @@ Sept 11, 2016
 
 SG 16% brix / 1.065 (no temp adjust 85F)
 
-- 46 oz [Ginger and Lemongrass (WTC)](thedevoteausa.myshopify.com/products/ginger-and-lemongrass-wtc) tea boiled 10 minutes
+- 6 oz [Ginger and Lemongrass (WTC)](thedevoteausa.myshopify.com/products/ginger-and-lemongrass-wtc) tea boiled 10 minutes
 - 3 Gallons of preservative-free apple juice
 - yeast - [Red Star Cote des Blancs](http://www.northernbrewer.com/shop/red-star-cote-des-blanc-epernay-2)
 - 1 lb dark brown sugar
