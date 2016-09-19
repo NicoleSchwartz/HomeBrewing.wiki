@@ -18,25 +18,53 @@ http://www.northernbrewer.com/shop/sterling-hop-pellets
 Belgian Wit Ale Yeast White Labs WLP400
 http://www.northernbrewer.com/shop/wl-belgian-wit-ale
 
+Forced to Substitute due to dead yeast above
+Belgian Ale Yeast White Labs WLP550
+http://www.northernbrewer.com/wl-belgian-ale
+http://www.whitelabs.com/yeast/wlp550-belgian-ale-yeast
+
+
 8 oz
 WTC Lemongrass & Ginger white tea
 
-### Test Batches
+### Steps
 
-## Steps:
+Bring 5 gallons (note, next time do 4 gallons) to 180F (next time try 100+)
+Mix in both DME
+Keep stirring, lots of foam, watch for boil over
+
+Get back to boil, add hops in bag, boil 50 minutes
+Add tea, boil 10 minutes
+
+Cool, add yeast
 
 # Batches
+
+##1
+WTC LG
 ### Brewed
-date
-
-SG:
+date: 9/18/16
+SG: 1.050, 11%
+pitched at 80F (+10 over suggested)
 ### Racked
-date
-
+date:
 SG:
 ###Bottled
-date
+date:
+SG:
+# Opinions
 
+##2
+straight, no tea
+### Brewed
+date: 9/18/16
+SG: 1.060, 15%
+pitched at 80F (+10 over suggested)
+### Racked
+date:
+SG:
+###Bottled
+date:
 SG:
 # Opinions
 
