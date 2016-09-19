@@ -19,13 +19,15 @@ Belgian Wit Ale Yeast White Labs WLP400
 http://www.northernbrewer.com/shop/wl-belgian-wit-ale
 
 Forced to Substitute due to dead yeast above
+
 Belgian Ale Yeast White Labs WLP550
 http://www.northernbrewer.com/wl-belgian-ale
+
 http://www.whitelabs.com/yeast/wlp550-belgian-ale-yeast
 
-
 8 oz
-WTC Lemongrass & Ginger white tea
+WTC Lemongrass & Ginger white tea 
+http://thedevoteausa.myshopify.com/collections/white-tea/products/ginger-and-lemongrass-wtc
 
 ### Steps
 
@@ -52,7 +54,7 @@ SG:
 ###Bottled
 date:
 SG:
-# Opinions
+### Opinions
 
 ##2
 straight, no tea
@@ -66,6 +68,6 @@ SG:
 ###Bottled
 date:
 SG:
-# Opinions
+### Opinions
 
 [Pictures](https://goo.gl/photos/Go5rPaYepw9j2tNTA)
