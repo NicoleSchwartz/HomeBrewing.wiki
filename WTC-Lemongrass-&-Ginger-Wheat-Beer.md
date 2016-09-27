@@ -44,10 +44,21 @@ Cool, add yeast
 
 ##1
 WTC LG
+
 ### Brewed
+
 date: 9/18/16
+
 SG: 1.050, 11%
+
 pitched at 80F (+10 over suggested)
+
+Super slow (>24 hour) start
+
+date: 9/24/16
+
+SG: 1.032, 7.5%
+
 ### Racked
 date:
 SG:
@@ -58,10 +69,21 @@ SG:
 
 ##2
 straight, no tea
+
 ### Brewed
+
 date: 9/18/16
+
 SG: 1.060, 15%
+
 pitched at 80F (+10 over suggested)
+
+Super slow (>24 hour) start
+
+date: 9/18/16
+
+SG: 1.035, 8%
+
 ### Racked
 date:
 SG:
