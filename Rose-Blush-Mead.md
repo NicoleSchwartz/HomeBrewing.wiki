@@ -88,3 +88,27 @@ SG 1.000
 ABV %11.9
 
 [Pictures](https://goo.gl/photos/Go5rPaYepw9j2tNTA)
+
+##2
+1 gallon batch
+
+2lb 4oz honey
+
+~.5 gallons iced rose blush tea
+
+finished with hot water
+
+yeast Lalvin ec-1118
+
+### Brewed On
+
+9/24/16
+
+1 measured 9/26/16 SG: 1.050 Brix %12 
+2 measured 9/26/16 SG: 1.060 Brix %15
+3 measured 9/26/16 SG: 1.070 Brix %17
+4 measured 9/26/16 SG: 1.042 Brix %10.5
+
+### Racked On
+
+### Bottled On
