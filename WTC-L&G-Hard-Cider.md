@@ -119,9 +119,9 @@ SG 16% brix / 1.065 (no temp adjust 85F)
 
 ### Racked On
 
-date:
+date: 9/24/16
 
-SG:
+SG: 1.020 / BRIX 5%
 
 ### Bottled On
 
