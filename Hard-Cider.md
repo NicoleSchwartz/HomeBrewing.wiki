@@ -78,6 +78,11 @@ If you’d like still cider, add a small amount of sulfite, usually 1/4 tsp per 
 
 SG 15% brix / 1.060 (no temp adjust 85F)
 
+
+date: 9/24/16
+
+SG: 1.020 / BRIX 5%
+
 ### Racked On
 
 
@@ -109,6 +114,11 @@ SG 15% brix / 1.060 (no temp adjust 85F)
 - 3 Gallons of preservative-free apple juice
 - yeast - [Red Star Cote des Blancs](http://www.northernbrewer.com/shop/red-star-cote-des-blanc-epernay-2)
 - 1 lb dark brown sugar
+
+
+date: 9/24/16
+
+SG: 1.020 / BRIX 5%
 
 ### Racked On
 
