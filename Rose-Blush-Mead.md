@@ -94,7 +94,7 @@ ABV %11.9
 
 2lb 4oz honey
 
-~.5 gallons iced rose blush tea
+~.5 gallons iced rose blush tea - made 2.25oz tea in 96oz water x2 then divided by 3
 
 finished with hot water
 
