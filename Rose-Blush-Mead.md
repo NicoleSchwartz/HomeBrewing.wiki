@@ -100,6 +100,16 @@ finished with hot water
 
 yeast Lalvin ec-1118
 
+notes
+
+Forgot nutrient in fermentor on steps 5 and 7
+
+swapped steps 5 and 7
+
+Forgot to measure PH
+
+did not melt honey in advance
+
 ### Brewed On
 
 9/24/16
