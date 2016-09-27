@@ -96,7 +96,7 @@ ABV 11.9%
 
 6lb 4oz honey
 
-2 gallons iced 1001 nights tea
+2 gallons iced 1001 nights tea - Made with 3.4oz tea in 96oz water x2
 
 finished with hot water
 
