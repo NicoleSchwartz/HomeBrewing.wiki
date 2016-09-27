@@ -89,3 +89,27 @@ SG 1.000
 ABV 11.9%
 
 [Pictures](https://goo.gl/photos/Go5rPaYepw9j2tNTA)
+
+##2
+
+3 gallon batch
+
+6lb 4oz honey
+
+2 gallons iced 1001 nights tea
+
+finished with hot water
+
+yeast Lalvin ec-1118
+
+### Brewed On
+
+9/24/16
+
+pause before measure 9/26/16
+
+SG 1.050 / 12%
+
+### Racked On
+
+### Bottled On
