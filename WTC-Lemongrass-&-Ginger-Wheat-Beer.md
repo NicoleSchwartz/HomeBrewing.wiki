@@ -60,8 +60,11 @@ date: 9/24/16
 SG: 1.032, 7.5%
 
 ### Racked
-date:
-SG:
+
+date: 10/1/16
+
+SG: 1.029 / 7.4%
+
 ###Bottled
 date:
 SG:
@@ -85,8 +88,11 @@ date: 9/18/16
 SG: 1.035, 8%
 
 ### Racked
-date:
-SG:
+
+date: 10/1/16
+
+SG: 1.032 / 7.9%
+
 ###Bottled
 date:
 SG:
