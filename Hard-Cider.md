@@ -85,6 +85,9 @@ SG: 1.020 / BRIX 5%
 
 ### Racked On
 
+date: 10/1/16
+
+SG: 1.020 / 5%
 
 ### Bottled On
 
@@ -122,9 +125,9 @@ SG: 1.020 / BRIX 5%
 
 ### Racked On
 
-date:
+date: 10/1/16
 
-SG:
+SG: 1.020 / 5%
 
 ### Bottled On
 
