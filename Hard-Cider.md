@@ -91,15 +91,17 @@ SG: 1.020 / 5%
 
 ### Bottled On
 
-date
+date 11-6-16
 
-SG
+SG 6% 1.024
 
-Priming Sugar
+Priming Sugar none
 
-ABV: 
+ABV: 4.73%
 
 ### Feedback
+
+very acidic / alcoholic, not smooth
 
 ##2 Store juice
 
@@ -131,12 +133,14 @@ SG: 1.020 / 5%
 
 ### Bottled On
 
-date:
+date: 11-6-16
 
-SG:
+SG: 5% 1.020
 
-Priming Sugar: 
+Priming Sugar: none
 
-ABV: 
+ABV:  5.25%
 
 ### Feedback
+
+very acidic / alcoholic, not smooth
