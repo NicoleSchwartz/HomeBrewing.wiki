@@ -94,8 +94,15 @@ date: 10/1/16
 SG: 1.032 / 7.9%
 
 ###Bottled
-date:
-SG:
+
+date: 11-6-16
+
+SG: 9% 1.035
+
+ABV: 3.28%
+
+corn sugar: 9 1/8oz in ~5 gal
+
 ### Opinions
 
 [Pictures](https://goo.gl/photos/Go5rPaYepw9j2tNTA)
