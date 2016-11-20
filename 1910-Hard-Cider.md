@@ -122,12 +122,10 @@ SG: 1.025 / BRIX 6%
 
 ### Bottled On
 
-date:
+date: 11/19/16
 
-SG:
+SG: 6% 1.023
 
-Priming Sugar: 
-
-ABV: 
+ABV: 0.26%
 
 ### Feedback
