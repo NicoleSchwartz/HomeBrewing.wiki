@@ -66,8 +66,15 @@ date: 10/1/16
 SG: 1.029 / 7.4%
 
 ###Bottled
-date:
-SG:
+
+date: 11/19/2016
+
+9.2oz corn sugar
+
+SG: 1.040 / 10%
+
+ABV: 3.28%
+
 ### Opinions
 
 ##2
