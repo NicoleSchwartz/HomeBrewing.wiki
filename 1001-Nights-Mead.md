@@ -120,6 +120,10 @@ pause before measure 9/26/16
 
 SG 1.050 / 12%
 
-### Racked On
-
 ### Bottled On
+
+11/19/16
+
+SG: 10% 1.040
+
+ABV 1.31%
