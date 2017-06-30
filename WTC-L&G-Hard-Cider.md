@@ -3,7 +3,7 @@
 ## Ingredients ##
 - 4.5 oz [Ginger and Lemongrass (WTC)](thedevoteausa.myshopify.com/products/ginger-and-lemongrass-wtc) tea
 - 11 Qt gallons of preservative-free apple juice
-- yeast - [Red Star Cote des Blancs](http://www.northernbrewer.com/shop/red-star-cote-des-blanc-epernay-2)
+- yeast - [Red Star Cote des Blancs](http://www.northernbrewer.com/shop/red-star-cote-des-blanc-epernay-2) - suggested to try ale yeast instead
 - pectic enzyme
 - [yeast nutrient](http://www.northernbrewer.com/shop/yeast-nutrient)
 - [yeast energizer](http://www.northernbrewer.com/shop/yeast-energizer)
