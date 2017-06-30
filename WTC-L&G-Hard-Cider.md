@@ -134,3 +134,5 @@ Priming Sugar:
 ABV: 
 
 ### Feedback
+TERRIBLE
+Tastes like cheap alcohol and has low ABV
