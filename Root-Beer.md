@@ -1,9 +1,9 @@
 "sassafras root, Other possible root beer ingredients include vanilla, ginger, licorice root, anise seed, birch bark, juniper berries, star anise, chirreta, yerba mate, dog grass, wild cherry bark and roots of sarsaparilla, burdock, yellow dock, dandelion and spikenard. Hops are also found in many recipes and are used to balance the sweetness with a touch of bitterness and the bark of a South American tree called Quillaia saponica is sometimes used as a heading agent."
 https://byo.com/bock/item/563-down-to-the-root-make-your-own-root-beer
 
-#Old Prospector Root Beer
+# Old Prospector Root Beer
 (5 gallons/19 L) 
-##Ingredients 
+## Ingredients 
 * 4 oz. (113 g) dried sarsaparilla root 
 * 2 oz. (57 g) dried burdock root 
 * 2 oz. (57 g) dried yellow dock root 
@@ -12,7 +12,7 @@ https://byo.com/bock/item/563-down-to-the-root-make-your-own-root-beer
 * 8 cups sugar 12 fl. oz. (355 mL) molasses 
 * 1/2 pkg (~5 g) ale yeast (optional)
 
-##Step by Step 
+## Step by Step 
 Simmer herbs in water for 30 minutes. Add sugar and molasses, stir to dissolve, and let sit for 15 minutes above 160 °F (71 °C). Cool root beer, siphon to keg and add water to make 5 gallons (19 L) . Force carbonate. (Or, add yeast and bottle.) 
 https://byo.com/bock/item/563-down-to-the-root-make-your-own-root-beer
 
