@@ -72,7 +72,7 @@ If you’d like still cider, add a small amount of sulfite, usually 1/4 tsp per 
 
 # Batches
 
-##1
+## 1
 
 ### Brewed On
 
@@ -104,7 +104,7 @@ Update:
 Needs more tea
 needs different yeast - try Belgian Strong Ale Yeast WLP545
 
-##2
+## 2
 
 ### Brewed On
 
@@ -133,6 +133,6 @@ Priming Sugar:
 
 ABV: 
 
-### Feedback
+### Feedback Batch 2
 TERRIBLE
 Tastes like cheap alcohol and has low ABV
