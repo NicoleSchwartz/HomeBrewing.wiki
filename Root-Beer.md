@@ -16,35 +16,7 @@ https://byo.com/bock/item/563-down-to-the-root-make-your-own-root-beer
 Simmer herbs in water for 30 minutes. Add sugar and molasses, stir to dissolve, and let sit for 15 minutes above 160 °F (71 °C). Cool root beer, siphon to keg and add water to make 5 gallons (19 L) . Force carbonate. (Or, add yeast and bottle.) 
 https://byo.com/bock/item/563-down-to-the-root-make-your-own-root-beer
 
-#Crazy8
-##Ingredients
-* 1 gallon filtered water, divided
-* 1 tablespoon sarsaparilla root bark (see note above)
-* 1 tablespoon sassafras root bark (see note above)
-* 1 tablespoon birch bark (see note above)
-* 3 star anise pods
-* 1 vanilla bean, split and scraped
-* 1/2 teaspoon crushed ginger
-* 4 sprigs chocolate mint (see note above)
-* 1 1/2 cups brown sugar, packed
-* 1/2 cup molasses
-* 1/8 teaspoon ale yeast
-
-##Directions
-1.
-Combine 2 quarts water, sassafras, sarsaparilla, birch, mint, star anise, ginger, and vanilla in a medium saucepan. Bring to a boil, reduce to a simmer, and cook for 10 minutes. Remove pot from heat, cover, and let steep for 2 hours.
-
-2.
-Strain liquid through fine mesh strainer lined with cheesecloth into large pot. Add remaining 2 quarts water along with the brown sugar and molasses. Stir until mixture is integrated, then cover.
-
-3.
-Let cool to 75°F, then stir in yeast and let it sit for 15 minutes. Fill plastic bottles with mixture, leaving 2 inches of space at top. Screw on caps. Keep bottles at room temperature for 36 hours, then open a bottle slowly and carefully to see if it is carbonated enough. If it is, then go on to step 4. If not, reseal the bottle and let rest for another 12 to 24 hours until desired carbonation is reached.
-
-4.
-Place bottles in the refrigerator for 2 days before drinking. You can store refrigerated root beer for about one month.
-http://www.seriouseats.com/recipes/2012/08/diy-root-beer-how-to-brew-your-own-root-beer-recipe.html
-
-# Crazy8 2 gallons
+# 2 gallons
 
 ## Ingredients:
 * 3 Star Anise
@@ -58,24 +30,23 @@ http://www.seriouseats.com/recipes/2012/08/diy-root-beer-how-to-brew-your-own-ro
 * 1 1/2 cp. Brown Sugar (only use light brown sugar)
 * 1/4 cp. Chopped Raisins
 * 1/4 tsp. Nutmeg
-* 1/4 tsp. Champagne Yeast (1/4tsp/ gal)
+* 1/4 tsp. Champagne Yeast (1/4tsp/ gal) or * 1/8 teaspoon ale yeast
+* 1 tablespoon birch bark (see note above)
+* 1/2 teaspoon crushed ginger
+* 4 sprigs chocolate mint (see note above)
 
 ##Instructions:
-1. In a large deep pot, put in 4 quarts of water.
-2. While water is heating up, place all ingredients into pot except brown sugar.
-3. Let boil for 30 minutes.
-4. Add brown sugar toward end of boiling time
-5. Add the remaining 4 quarts of water. Turn off heat and let steep to 60-95 degrees F (70-75 degrees may be optimal). Any hotter and yeast will not survive. 
-
-- If bottling
-a. Pour liquid through fine mesh funnel into Ale Pale
-b. Once target temp has been reached, add yeast and stir thoroughly and fill bottles
-
-- If putting into jug(s)
-c. Pour liquid through fine mesh funnel into jug
-d. Once jug has been filled add 1/4 tsp. champagne yeast
-
-6. Let sit for 3 days then put into fridge for another 3 days to chill and slow down yeast activity.
-7. ENJOY 
+1. In a large deep pot, put in 1 gallon of water.
+1. While water is heating up, place all ingredients into pot except brown sugar.
+1. Let boil for 30 minutes.
+1. Turn off heat let steep 2 hours
+1. Reheat add brown sugar
+1. Turn off heat, add the remaining 1 gallon of water, let steep to 60-95 degrees F (70-75 degrees may be optimal).
+1. Strain
+1. Stir in yeast and let it sit for 15 minutes. Fill plastic bottles with mixture, leaving 2 inches of space at top. Screw on caps. 
+1. Keep bottles at room temperature for 36 hours, then open a bottle slowly and carefully to see if it is carbonated enough. If it is, then go on to next step. If not, reseal the bottle and let rest for another 12 to 24 hours until desired carbonation is reached.
+1. Place bottles in the refrigerator for 2-3 days before drinking.
+1. You can store refrigerated root beer for about one month.
+http://www.seriouseats.com/recipes/2012/08/diy-root-beer-how-to-brew-your-own-root-beer-recipe.html
 http://www.homebrewtalk.com/showthread.php?t=362079
 http://www.homebrewtalk.com/showthread.php?t=410463
