@@ -32,28 +32,10 @@ http://www.northernbrewer.com/shop/safale-us-05-american-ale-yeast
 Lactose
 http://www.northernbrewer.com/shop/lactose-1-lb 
 
-X? oz
+7-8 oz
 Star Spangled Chai Tea
 https://thedevoteausa.myshopify.com/products/star-spangled-chai 
 
-### Test Batches
-1-1
-Star Spangled Chai 8.1oz per 6gal (1.35)
-
-1-2
-Star Spangled Chai 6.6oz per 6gal (1.10)
-
-1-3
-Star Spangled Chai 4.5oz per 6gal (.75)
-
-1-4
-Star Spangled Chai 2.4oz per 6gal (.4)
-
-1-5
-None
-
-2-0
-Star Spangled Chai 7.2oz per 6gal
 ## Steps:
 1. Prep your yeast (Optimum temp: 59°-75° F, 81% attenuation. 80degF +-6° for proofing temp)
 1. Steep in grain bag while bringing to 170F - we used 4 gallons to start
@@ -74,6 +56,25 @@ Star Spangled Chai 7.2oz per 6gal
 1. Record Starting gravity
 1. Ferment at 59-75F
  1. When you rack / secondary ferment add the Star Spangled Chai Tea and let sit >1 week
+
+### Test Batches
+1-1
+Star Spangled Chai 8.1oz per 6gal (1.35)
+
+1-2
+Star Spangled Chai 6.6oz per 6gal (1.10)
+
+1-3
+Star Spangled Chai 4.5oz per 6gal (.75)
+
+1-4
+Star Spangled Chai 2.4oz per 6gal (.4)
+
+1-5
+None
+
+2-0
+Star Spangled Chai 7.2oz per 6gal
 
 # Batches
 ## 1
