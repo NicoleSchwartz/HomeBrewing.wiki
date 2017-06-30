@@ -47,19 +47,18 @@ http://www.seriouseats.com/recipes/2012/08/diy-root-beer-how-to-brew-your-own-ro
 # Crazy8 2 gallons
 
 ## Ingredients:
+* 3 Star Anise
+* 2 Vanilla Bean (Split and scraped)
+* 2 tsp. Vanilla Extract
 * 8 Qts. Water
 * 24 oz. Honey
-* 3 Star Anise
 * 1/4 tsp. Salt (try without)
 * 1/4 cp. Sarsaparilla 
 * 1/4 cp. Sassafras
-* 1 1/2 cp. Brown Sugar (try dark)
-* 2 Vanilla Bean (Split and scraped)
-* 2 tsp. Vanilla Extract
+* 1 1/2 cp. Brown Sugar (only use light brown sugar)
 * 1/4 cp. Chopped Raisins
 * 1/4 tsp. Nutmeg
-* 1/4 oz. Juniper Berries (50)
-* 1/4 tsp. Champagne Yeast (1/8tsp/ gal)
+* 1/4 tsp. Champagne Yeast (1/4tsp/ gal)
 
 ##Instructions:
 1. In a large deep pot, put in 4 quarts of water.
@@ -79,20 +78,4 @@ d. Once jug has been filled add 1/4 tsp. champagne yeast
 6. Let sit for 3 days then put into fridge for another 3 days to chill and slow down yeast activity.
 7. ENJOY 
 http://www.homebrewtalk.com/showthread.php?t=362079
-
-## Ingredients:
-* 8 Qts. Water
-* 24 oz. Honey
-* 1/4 tsp. Salt (try without)
-* 1/4 cp. Sarsaparilla 
-* 1/4 cp. Sassafras
-* 1 1/2 cp. Brown Sugar (only use light brown sugar)
-* 2 tsp. Vanilla Flavoring (not extract)
-* 1/4 cp. Chopped Raisins
-* 1/4 tsp. Nutmeg
-* 1/4 tsp. Champagne Yeast (1/4tsp/ gal)
-
-I removed juniper berries because as I really paid attention to the flavors, I was picking up something in the background that I couldn't decide if I liked or not. So I looked over all my ingredients and I thought "Well the only "weird" thing here is maybe the juniper berries." Sure enough once I removed them that odd background flavor was no longer there.
-
-Klowneyy, or anyone else who may be interested, I have a YouTube channel that goes through some root beer brewing stuff, sanitizing, etc. that you might find helpful. Just do a search in YouTube for KD0RVY. Thats a zero not an "O". Hope this helps.
 http://www.homebrewtalk.com/showthread.php?t=410463
