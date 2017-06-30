@@ -1,4 +1,4 @@
-"The traditional flavor of "old time" root beer came from sassafras root, often paired with sarsaparilla root. However, in 1960, the Food and Drug Administration banned the use of sassafras in processed foods — including commercial root beer — after it was found to cause cancer in laboratory rats. It is still legal to sell the root and bark. Many recipes still call for this ingredient, but don't despair; there are now extracts available with the safrole (the carcinogenic substance in sassafras root) removed that will still impart the proper flavor. Other possible root beer ingredients include vanilla, ginger, licorice root, anise seed, birch bark, juniper berries, star anise, chirreta, yerba mate, dog grass, wild cherry bark and roots of sarsaparilla, burdock, yellow dock, dandelion and spikenard. Hops are also found in many recipes and are used to balance the sweetness with a touch of bitterness and the bark of a South American tree called Quillaia saponica is sometimes used as a heading agent. If there is a particular commercial root beer you enjoy, take a look at its label. Most simply list "natural and artificial flavors," but a few — including the German "gourmet" root beer, Virgil's — give all their ingredients."
+"sassafras root, Other possible root beer ingredients include vanilla, ginger, licorice root, anise seed, birch bark, juniper berries, star anise, chirreta, yerba mate, dog grass, wild cherry bark and roots of sarsaparilla, burdock, yellow dock, dandelion and spikenard. Hops are also found in many recipes and are used to balance the sweetness with a touch of bitterness and the bark of a South American tree called Quillaia saponica is sometimes used as a heading agent."
 https://byo.com/bock/item/563-down-to-the-root-make-your-own-root-beer
 
 #Old Prospector Root Beer
@@ -29,6 +29,7 @@ https://byo.com/bock/item/563-down-to-the-root-make-your-own-root-beer
 * 1 1/2 cups brown sugar, packed
 * 1/2 cup molasses
 * 1/8 teaspoon ale yeast
+
 ##Directions
 1.
 Combine 2 quarts water, sassafras, sarsaparilla, birch, mint, star anise, ginger, and vanilla in a medium saucepan. Bring to a boil, reduce to a simmer, and cook for 10 minutes. Remove pot from heat, cover, and let steep for 2 hours.
@@ -43,21 +44,22 @@ Let cool to 75°F, then stir in yeast and let it sit for 15 minutes. Fill plasti
 Place bottles in the refrigerator for 2 days before drinking. You can store refrigerated root beer for about one month.
 http://www.seriouseats.com/recipes/2012/08/diy-root-beer-how-to-brew-your-own-root-beer-recipe.html
 
-#Crazy8 2 gallons
-##Ingredients:
-8 Qts. Water
-24 oz. Honey
-3 Star Anise
-1/4 tsp. Salt (try without)
-1/4 cp. Sarsaparilla 
-1/4 cp. Sassafras
-1 1/2 cp. Brown Sugar (try dark)
-2 Vanilla Bean (Split and scraped)
-2 tsp. Vanilla Extract
-1/4 cp. Chopped Raisins
-1/4 tsp. Nutmeg
-1/4 oz. Juniper Berries (50)
-1/4 tsp. Champagne Yeast (1/8tsp/ gal)
+# Crazy8 2 gallons
+
+## Ingredients:
+* 8 Qts. Water
+* 24 oz. Honey
+* 3 Star Anise
+* 1/4 tsp. Salt (try without)
+* 1/4 cp. Sarsaparilla 
+* 1/4 cp. Sassafras
+* 1 1/2 cp. Brown Sugar (try dark)
+* 2 Vanilla Bean (Split and scraped)
+* 2 tsp. Vanilla Extract
+* 1/4 cp. Chopped Raisins
+* 1/4 tsp. Nutmeg
+* 1/4 oz. Juniper Berries (50)
+* 1/4 tsp. Champagne Yeast (1/8tsp/ gal)
 
 ##Instructions:
 1. In a large deep pot, put in 4 quarts of water.
@@ -78,7 +80,7 @@ d. Once jug has been filled add 1/4 tsp. champagne yeast
 7. ENJOY 
 http://www.homebrewtalk.com/showthread.php?t=362079
 
-Ingredients:
+## Ingredients:
 * 8 Qts. Water
 * 24 oz. Honey
 * 1/4 tsp. Salt (try without)
