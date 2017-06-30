@@ -22,3 +22,5 @@ Not yet made
 * Finbarr’s Revenge Nut brown
 * Star Chai Rootbeer
 * [Lapsang Souchong Porter](https://github.com/NicoleSchwartz/HomeBrewing/wiki/Lapsang-Souchong-Porter)
+* [Non-Alcoholic Root Beer](https://github.com/NicoleSchwartz/HomeBrewing/wiki/Root-Beer)
+* Non-Alcoholic Ginger Beer
