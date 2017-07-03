@@ -114,7 +114,7 @@ corn sugar: 9 1/8oz in ~5 gal
 
 [Pictures](https://goo.gl/photos/Go5rPaYepw9j2tNTA)
 
-##3
+## 3
 
 ### Brewed
 
@@ -143,7 +143,7 @@ date:
 
 SG: 
 
-###Bottled
+### Bottled
 
 date: 
 
