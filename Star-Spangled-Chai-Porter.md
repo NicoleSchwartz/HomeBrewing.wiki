@@ -141,6 +141,7 @@ Added grains at 140F instead of as soon as started water on heat.
 
 8oz SSC
 
+Pitched at 80F (+10 over suggested)
 Safale-05 dry yeast not very active (59-75F)
 
 ### Racked
