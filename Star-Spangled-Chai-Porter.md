@@ -149,7 +149,7 @@ Safale-05 dry yeast not very active (59-75F)
 
 SG: 
 
-###Bottled
+### Bottled
 ?/?/17
 
 SG:
