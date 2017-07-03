@@ -113,3 +113,44 @@ corn sugar: 9 1/8oz in ~5 gal
 ### Opinions
 
 [Pictures](https://goo.gl/photos/Go5rPaYepw9j2tNTA)
+
+##3
+
+### Brewed
+
+date: 7/2/17
+
+SG: 2%, 1.007
+
+Notes:
+
+Pitched at 80F (+10 over suggested)
+
+5 gallons not 6
+
+7 oz WTC L&G
+
+.5oz dried ginger root
+
+1.0 oz hop
+
+Safale K-97 dry yeast (59-68F)
+http://www.northernbrewer.com/safale-k-97
+
+### Racked
+
+date: 
+
+SG: 
+
+###Bottled
+
+date: 
+
+SG: 
+
+ABV: 
+
+Added:
+
+### Opinions
