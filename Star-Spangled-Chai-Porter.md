@@ -126,3 +126,33 @@ Added 2.5 oz corn sugar (should have added 2 as we were down to 4 gallons)
 SG: 1.022
 
 ABV: 6.3%
+
+## 3
+### Brewed
+7/2/17
+
+SG: 1.015, 3.82%
+
+Notes:
+
+Added lactose at start of boil instead of end. 
+
+Added grains at 140F instead of as soon as started water on heat.
+
+8oz SSC
+
+Safale-05 dry yeast not very active (59-75F)
+
+### Racked
+?/?/17
+
+SG: 
+
+###Bottled
+?/?/17
+
+SG:
+
+Added:
+
+ABV: 
