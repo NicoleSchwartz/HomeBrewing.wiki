@@ -86,17 +86,17 @@ SG:
 8/2/15
 
 SG: 1.020
-###Bottled
+### Bottled
 8/9/15
 
 # Opinions
 
-more porter than stout, need to tweak recipe
+more porter than stout, need to tweak the recipe
 
-##.4
+## .4
 mellow, sweet, not much flavor
 
-##.75
+## .75
 strong anise smell, tastes a bit like rootbeer, a little coffee/toffee
 
 ## 1.1
@@ -118,7 +118,7 @@ SG: 1.070
 
 SG: 1.026
 
-###Bottled
+### Bottled
 4/23/16
 
 Added 2.5 oz corn sugar (should have added 2 as we were down to 4 gallons)
@@ -145,15 +145,19 @@ Pitched at 80F (+10 over suggested)
 Safale-05 dry yeast not very active (59-75F)
 
 ### Racked
-?/?/17
+7/16/17
 
-SG: 
+SG: 7, 1.028
+
+thin body, way more than 6 gallons
 
 ### Bottled
-?/?/17
+8/6/17
 
-SG:
+SG: 1.025
 
-Added:
+Added: 2.5oz corn sugar in 2c water
 
-ABV: 
+ABV: 1.31%
+
+over 6.5 gallons, very watered down
