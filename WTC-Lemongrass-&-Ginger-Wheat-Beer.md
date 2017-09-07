@@ -42,7 +42,7 @@ Cool, add yeast
 
 # Batches
 
-##1
+## 1
 WTC LG
 
 ### Brewed
@@ -65,7 +65,7 @@ date: 10/1/16
 
 SG: 1.029 / 7.4%
 
-###Bottled
+### Bottled
 
 date: 11/19/2016
 
@@ -77,7 +77,7 @@ ABV: 3.28%
 
 ### Opinions
 
-##2
+## 2
 straight, no tea
 
 ### Brewed
@@ -100,7 +100,7 @@ date: 10/1/16
 
 SG: 1.032 / 7.9%
 
-###Bottled
+### Bottled
 
 date: 11-6-16
 
