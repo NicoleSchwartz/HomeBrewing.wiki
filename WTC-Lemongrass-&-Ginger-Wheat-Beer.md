@@ -77,6 +77,9 @@ ABV: 3.28%
 
 ### Opinions
 
+super foamy
+light on tea flavor, light on ginger flavor, lemongrass present
+
 ## 2
 straight, no tea
 
@@ -126,7 +129,7 @@ Notes:
 
 Pitched at 80F (+10 over suggested)
 
-5 gallons not 6
+5-6 gallons
 
 7 oz WTC L&G
 
@@ -139,18 +142,20 @@ http://www.northernbrewer.com/safale-k-97
 
 ### Racked
 
-date: 
+date: 7/16/17 
 
-SG: 
+SG: 7.5, 1.030%
+
+thin body, must also lost to overflow
 
 ### Bottled
 
-date: 
+date: 8/19/17
 
-SG: 
+SG: 7, 1.028%
 
-ABV: 
+ABV: 2.76%
 
-Added:
+Added: 4-5g corn sugar
 
 ### Opinions
