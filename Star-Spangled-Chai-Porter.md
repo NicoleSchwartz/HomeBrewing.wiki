@@ -71,6 +71,55 @@ https://thedevoteausa.myshopify.com/products/star-spangled-chai
 1. Record Starting gravity
 1. Ferment at 64-74F for ~2 weeks
 
+## 4
+### Brewed
+05/31/2020
+
+SG: 5, 1.020
+
+Notes:
+
+New supplier [estatebrewing.ca](estatebrewing.ca)
+
+- 3.3 lbs Brewers Best Unhopped Light Liquid Malt sub for Breiss Golden Light LME (ah! i should have used 2 cans!)
+- 1 lb Crystal malt sub for Amber Malt
+- 1 oz Cascade hops sub for Northern Brewer (DE) hops
+- Spiced Chai (114g assam + 100g ceylon + 3g corse cracke dpepper + 5g cinnamon bark + 3g whole cloves + 5g star anise) sub for 8 oz Star Spangled Chai Tea
+
+used too warm of water (~110f) to proof yeast, and too little water (it was active though)
+
+went to 180 not 170 on grain steep
+
+immediately added the LME instead of waiting, also only half expected LME
+
+Could not get it up to 212 only 205 after adding LME so at 205 added hops
+
+forgot hops bag
+
+45 for lactose
+
+50 for tea and chiller
+
+added yeast into fermentor last not first
+
+about 65F
+
+### Racked
+mm/dd/yyyy
+
+SG: 
+
+Notes:
+
+### Bottled
+mm/dd/yyyy
+
+SG: 
+
+Added: 
+
+ABV: %
+
 ### Test Batches
 1-1
 Star Spangled Chai 8.1oz per 6gal (1.35)
@@ -175,52 +224,3 @@ Added: 2.5oz corn sugar in 2c water
 ABV: 1.31%
 
 over 6.5 gallons, very watered down
-
-## 4
-### Brewed
-05/31/2020
-
-SG: 5, 1.020
-
-Notes:
-
-New supplier [estatebrewing.ca](estatebrewing.ca)
-
-- 3.3 lbs Brewers Best Unhopped Light Liquid Malt sub for Breiss Golden Light LME (ah! i should have used 2 cans!)
-- 1 lb Crystal malt sub for Amber Malt
-- 1 oz Cascade hops sub for Northern Brewer (DE) hops
-- Spiced Chai (114g assam + 100g ceylon + 3g corse cracke dpepper + 5g cinnamon bark + 3g whole cloves + 5g star anise) sub for 8 oz Star Spangled Chai Tea
-
-used too warm of water (~110f) to proof yeast, and too little water (it was active though)
-
-went to 180 not 170 on grain steep
-
-immediately added the LME instead of waiting, also only half expected LME
-
-Could not get it up to 212 only 205 after adding LME so at 205 added hops
-
-forgot hops bag
-
-45 for lactose
-
-50 for tea and chiller
-
-added yeast into fermentor last not first
-
-about 65F
-
-### Racked
-mm/dd/yyyy
-
-SG: 
-
-Notes:
-
-### Bottled
-mm/dd/yyyy
-
-SG: 
-
-Added: 
-
-ABV: %
