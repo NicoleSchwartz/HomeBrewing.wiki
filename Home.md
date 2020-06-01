@@ -24,3 +24,6 @@ Not yet made
 * [Lapsang Souchong Porter](https://github.com/NicoleSchwartz/HomeBrewing/wiki/Lapsang-Souchong-Porter)
 * [Non-Alcoholic Root Beer](https://github.com/NicoleSchwartz/HomeBrewing/wiki/Root-Beer)
 * [Ginger Beer](https://github.com/NicoleSchwartz/HomeBrewing/wiki/Ginger-Beer)
+
+Useful Links:
+* How to correct low (or high) original gravity https://www.beercraftr.com/correct-original-gravity/
