@@ -102,7 +102,16 @@ forgot hops bag
 
 added yeast into fermentor last not first
 
+added only half LME, added rest 2 days later
+
 about 65F
+
+How to Calculate OG - https://docs.brewersfriend.com/faq/recipes#recipes18
+
+https://www.brewersfriend.com/homebrew/recipe/view/1010009/star-spangled-chai-porter
+OG 1.061
+FG 1.017
+Expected ABV 5.81%
 
 ### Racked
 mm/dd/yyyy
