@@ -27,3 +27,8 @@ Not yet made
 
 Useful Links:
 * How to correct low (or high) original gravity https://www.beercraftr.com/correct-original-gravity/
+* https://www.brewersfriend.com/checklist-extract/
+* https://cdn2.brewersfriend.com/brewersfriend_checklist_extract.pdf
+* http://www.gtrbrewers.org/newsletter-articles/calculatingoriginalgravity
+* https://www.brewersfriend.com/brewday-extract/
+* https://cdn2.brewersfriend.com/brewersfriend_extractsheet.pdf
