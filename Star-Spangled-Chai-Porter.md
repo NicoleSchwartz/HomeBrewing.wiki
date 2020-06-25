@@ -114,11 +114,17 @@ FG 1.017
 Expected ABV 5.81%
 
 ### Racked
-mm/dd/yyyy
+06/13/2020
 
-SG: 
+SG: 8, 1.032
 
-Notes:
+Notes:probably should have left in secondary longer
+
+Checked 06/24/2020
+
+SG: 8, 1.032
+
+Notes: seems stuck, going to add more yeast once i buy some
 
 ### Bottled
 mm/dd/yyyy
