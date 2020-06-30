@@ -126,6 +126,12 @@ SG: 8, 1.032
 
 Notes: seems stuck, going to add more yeast once i buy some
 
+Checked 06/30/2020
+
+SG: 8, 1.032
+
+Notes: added 1 pack safale us-05 dry at temperature and moved to warmer room and stirred
+
 ### Bottled
 mm/dd/yyyy
 
