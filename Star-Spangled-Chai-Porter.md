@@ -133,11 +133,11 @@ SG: 8, 1.032
 Notes: added 1 pack safale us-05 dry at temperature and moved to warmer room and stirred
 
 ### Bottled
-mm/dd/yyyy
+07/20/2020
 
-SG: 
+SG: 6/1.023 
 
-Added: 
+Added: corn sugar
 
 ABV: %
 
