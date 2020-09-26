@@ -137,9 +137,9 @@ Notes: added 1 pack safale us-05 dry at temperature and moved to warmer room and
 
 SG: 6/1.023 
 
-Added: corn sugar
+Added: corn sugar 3/4 cup (4-5 oz by weight) of corn sugar
 
-ABV: %
+ABV: %1.53
 
 ### Test Batches
 1-1
